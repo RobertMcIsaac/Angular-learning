@@ -1,0 +1,34 @@
+{
+  "hash": "19a42fe4",
+  "configHash": "be14f721",
+  "lockfileHash": "799b7a8e",
+  "browserHash": "5d7217d8",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "69e9ac7b",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "e130d71a",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "b3c2fe40",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-GBCCHUFG": {
+      "file": "chunk-GBCCHUFG.js"
+    },
+    "chunk-WDMUDEB6": {
+      "file": "chunk-WDMUDEB6.js"
+    }
+  }
+}
